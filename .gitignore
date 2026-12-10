@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# renders, scans and plans belong next to the footage, not in the repo
+*.mp4
+scan.json
+plan*.json
+transcript.json
+calls.json
+clips.json
